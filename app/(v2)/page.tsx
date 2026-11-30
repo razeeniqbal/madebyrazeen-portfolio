@@ -20,6 +20,15 @@ export const metadata: Metadata = {
     'Razeen Iqbal, Data Engineer and AI Solutions Engineer. Civil engineering, then data, then AI: the products he builds, his professional data and AI work, training, writing and life away from the screen.',
 };
 
+// Site name for Google results (shown above the link instead of the bare domain).
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: profile.name,
+  alternateName: [profile.umbrella, [profile.title, profile.name].filter(Boolean).join(' ')],
+  url: SITE_URL,
+};
+
 const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -40,6 +49,7 @@ const person = {
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={website} />
       <JsonLd data={person} />
       <Hero />
       <Currently />
