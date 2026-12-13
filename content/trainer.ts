@@ -26,6 +26,8 @@ export interface TrainerEngagement {
   role: string;
   organization: string;
   partners: string[];
+  /** Shown instead of the dates when a plain range would mislead (two separate groups, or days not on record). */
+  dateLabel?: string;
   dateStart?: string;
   dateEnd?: string;
   year?: number;
@@ -53,6 +55,7 @@ type Raw = Omit<TrainerEngagement, 'mode' | 'dateStart' | 'dateEnd' | 'year' | '
 const engagements: TrainerEngagement[] = (data.engagements as Raw[]).map((e) => ({
   ...e,
   mode: e.mode as EngagementMode,
+  dateLabel: e.dateLabel || undefined,
   dateStart: e.dateStart ?? undefined,
   dateEnd: e.dateEnd ?? undefined,
   year: e.year ?? (e.dateStart ? Number(e.dateStart.slice(0, 4)) : undefined),
@@ -76,6 +79,7 @@ const day = (iso: string, parts: Intl.DateTimeFormatOptions) =>
  * Undefined means the date is omitted, never replaced with a placeholder.
  */
 export function engagementWhen(e: TrainerEngagement): string | undefined {
+  if (e.dateLabel) return e.dateLabel;
   if (e.dateStart) {
     const full = day(e.dateStart, { day: 'numeric', month: 'short', year: 'numeric' });
     if (!e.dateEnd || e.dateEnd === e.dateStart) return full;
@@ -94,8 +98,8 @@ export const trainerProfile = {
   href: '/Razeen_Iqbal_Trainer_Profile.pdf',
   fileName: 'Razeen_Iqbal_Trainer_Profile.pdf',
   preview: { src: '/assets/v2/trainer/trainer-profile-preview.webp', width: 900, height: 1273 },
-  pages: 4,
-  updated: 'November 2026',
+  pages: 5,
+  updated: 'December 2026',
 };
 
 export const getFeaturedTrainerEngagements = (): TrainerEngagement[] => getTrainerEngagements().filter((e) => e.featured);
@@ -119,7 +123,7 @@ function areaOf(topic: string): TopicArea | undefined {
   const t = topic.toLowerCase();
   if (/capstone/.test(t)) return undefined;
   if (/\bai\b|vertex|ml\b|machine learning|document ai|gemini|agent|prompt|context engineering|\brag\b/.test(t)) return 'ai';
-  if (/git/.test(t)) return 'dev';
+  if (/git|\btest|robot framework|selenium|appium/.test(t)) return 'dev';
   if (/power bi|power query|python|sql fundamentals|data analysis/.test(t)) return 'data';
   return 'cloud';
 }

@@ -6,7 +6,7 @@
  */
 import { profile, contact, education, recognition, bio } from '@/content/profile';
 import { getExperience, getRoleForProject } from '@/content/experience';
-import { getTrainerEngagements } from '@/content/trainer';
+import { engagementWhen, getTrainerEngagements } from '@/content/trainer';
 import { getLifeInterests } from '@/content/life';
 import { getProjects, getPrimaryBuilds } from '@/content/projects';
 import { getCaseStudy, type Block } from '@/content/case-studies';
@@ -102,7 +102,7 @@ export function buildKnowledge(): string {
   out.push(
     `## Training and speaking\n${getTrainerEngagements()
       .map((e) => {
-        const when = e.dateStart ? `${e.dateStart}${e.dateEnd && e.dateEnd !== e.dateStart ? ` to ${e.dateEnd}` : ''}` : e.year ? String(e.year) : '';
+        const when = engagementWhen(e);
         const meta = [e.organization + (e.partners.length ? ` with ${e.partners.join(', ')}` : ''), e.role, when, e.format].filter(Boolean).join('; ');
         return `- ${e.title} (${meta}). ${e.summary} Topics: ${e.topics.join(', ')}.`;
       })

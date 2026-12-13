@@ -117,6 +117,11 @@ export const assets = {
   trainer: {
     'suk-perak-session': img('/assets/v2/trainer/suk-perak-session.webp', 2000, 1500, 'Participants around a boardroom table during a session, two screens showing a slide on managed AI functions for semantic reasoning on unstructured data'),
     'suk-perak-google-wall': img('/assets/v2/trainer/suk-perak-google-wall.webp', 2000, 1500, 'Participants with backpacks gathered in front of a carved Google logo wall, some taking photos'),
+    'setel-group': img('/assets/v2/trainer/setel-group.webp', 810, 608, 'Five people standing in front of the Robot Framework Test Automation with AI title slide'),
+    'setel-presenting': img('/assets/v2/trainer/setel-presenting.webp', 720, 960, 'A trainer in a dark jacket explaining a slide titled Four steps from red to a diagnosis to participants with laptops'),
+    'setel-labs': img('/assets/v2/trainer/setel-labs.webp', 1280, 960, 'Participants working on code at their laptops while a facilitator looks on, in front of a UNITEN Ventures banner'),
+    'ekelas-studio': img('/assets/v2/trainer/ekelas-studio.webp', 720, 960, 'A trainer in a suit teaching online at a desk with a laptop and microphone, in front of a green screen'),
+    'ekelas-team': img('/assets/v2/trainer/ekelas-team.webp', 1280, 960, 'Five people smiling side by side in front of an abstract painting'),
     'marii-dep-room': img('/assets/v2/trainer/marii-dep-room.webp', 2000, 1325, 'Razeen presenting with a microphone to a full training room at MARii, laptops on the tables and a banner reading From AI Awareness to Agentic Action'),
     'marii-dep-presenting': img('/assets/v2/trainer/marii-dep-presenting.webp', 1325, 2000, 'Razeen speaking in front of two screens showing the Where this session fits slide of the Gemini Enterprise for Automotive deck'),
     'marii-dep-group-work': img('/assets/v2/trainer/marii-dep-group-work.webp', 2000, 1325, 'Razeen pointing to notes while three participants at a table work through an activity on their laptops'),
@@ -248,6 +253,9 @@ export const racePhotos: { date: string | null; image: ImageAsset }[] = [
   { date: '2026-11-01', image: img('/assets/v2/running/races/garmin-run-mas-2.webp', 1066, 1600, 'Razeen pointing at the camera with both hands, bib B 23996 on a blue Garmin race shirt') },
   { date: '2026-11-01', image: img('/assets/v2/running/races/garmin-run-mas-3.webp', 1066, 1600, 'Razeen running at dawn holding a banana, other runners blurred behind him') },
   { date: '2026-11-01', image: img('/assets/v2/running/races/garmin-run-mas-4.webp', 1066, 1600, 'Razeen flexing and pointing at himself, banana in hand, on a road lined with tall trees') },
+  { date: '2026-11-15', image: img('/assets/v2/running/races/kl-hm-1.webp', 853, 1280, 'Two runners in black KLHalf shirts and green caps pointing at the camera mid-run on a tree-lined road') },
+  { date: '2026-11-15', image: img('/assets/v2/running/races/kl-hm-2.webp', 853, 1280, 'Two runners in black KLHalf shirts on a city road at night, lit towers behind them') },
+  { date: '2026-11-15', image: img('/assets/v2/running/races/kl-hm-3.webp', 852, 1280, 'Two runners in black KLHalf shirts with their arms spread wide on a dark road before dawn') },
   { date: null, image: img('/assets/v2/running/races/more-1.webp', 853, 1280, 'Razeen running in a white race shirt and pink cap, giving peace signs') },
   { date: null, image: img('/assets/v2/running/races/more-2.webp', 1280, 718, 'Razeen running in a white race shirt among a group of runners on a city road') },
 ];

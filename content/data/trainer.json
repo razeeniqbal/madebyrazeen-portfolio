@@ -1,6 +1,168 @@
 {
   "engagements": [
     {
+      "slug": "setel-robot-framework",
+      "title": "Robot Framework Test Automation with AI",
+      "mode": "structured-training",
+      "role": "Co-trainer and Lab Facilitator",
+      "organization": "Setel",
+      "partners": [
+        "UNITEN Venture",
+        "IntelliLabs AI Solution"
+      ],
+      "dateLabel": "2 to 3 and 7 to 8 Dec 2026",
+      "dateStart": "2026-12-02",
+      "dateEnd": "2026-12-08",
+      "year": 2026,
+      "format": "Face-to-face, the same 2-day programme for two groups: ten modules, six labs and a final practical.",
+      "audience": "Setel's quality assurance team: manual QA executives and test automation engineers.",
+      "audienceShort": "QA team",
+      "summary": "Hands-on test automation for Setel's QA team, from a first Robot Framework test to web, API and mobile suites, with AI assistance and people reviewing the result.",
+      "topics": [
+        "Robot Framework fundamentals",
+        "Web test automation with SeleniumLibrary",
+        "API test automation with RequestsLibrary",
+        "Mobile test automation with Appium",
+        "Test reporting and troubleshooting",
+        "CI/CD with GitHub Actions and BrowserStack",
+        "AI-assisted testing with Cursor"
+      ],
+      "topicGroups": [
+        {
+          "label": "Foundations",
+          "topics": [
+            "Robot Framework fundamentals",
+            "Test reporting and troubleshooting"
+          ]
+        },
+        {
+          "label": "Web, API and mobile",
+          "topics": [
+            "Web test automation with SeleniumLibrary",
+            "API test automation with RequestsLibrary",
+            "Mobile test automation with Appium"
+          ]
+        },
+        {
+          "label": "Scale",
+          "topics": [
+            "CI/CD with GitHub Actions and BrowserStack"
+          ]
+        },
+        {
+          "label": "AI",
+          "topics": [
+            "AI-assisted testing with Cursor"
+          ]
+        }
+      ],
+      "journey": [
+        {
+          "label": "Audience",
+          "detail": "Two tracks in one room: manual testers new to automation, and automation engineers moving from Java."
+        },
+        {
+          "label": "Concept",
+          "detail": "How Robot Framework works, and how to write readable tests from reusable business keywords."
+        },
+        {
+          "label": "Hands-on",
+          "detail": "Six labs on a practice app with synthetic data. I supported participants at their desks through every lab."
+        },
+        {
+          "label": "Application",
+          "detail": "An AI-assisted project and a final practical, with people reviewing every generated test."
+        }
+      ],
+      "evidence": [
+        "setel-group",
+        "setel-presenting",
+        "setel-labs"
+      ],
+      "featured": true,
+      "visibility": "public"
+    },
+    {
+      "slug": "nadi-ekelas-gen-ai",
+      "title": "Gen AI for Form 1 to 4: Multi-Step Agent",
+      "mode": "structured-training",
+      "role": "Trainer",
+      "organization": "NADI eKelas",
+      "partners": [
+        "IntelliLabs AI Solution"
+      ],
+      "dateLabel": "Nov to Dec 2026",
+      "dateStart": "2026-11-26",
+      "dateEnd": null,
+      "year": 2026,
+      "format": "Online, in Bahasa Melayu: six core modules in November and three project support modules in December.",
+      "audience": "Secondary school students, Form 1 to Form 4.",
+      "audienceShort": "Secondary students",
+      "summary": "Online classes where each student designed, built, tested and pitched an AI agent of their own for a real problem at school or in the community.",
+      "topics": [
+        "From chatbot to AI agent",
+        "Prompt writing",
+        "AI agent design",
+        "Gemini Canvas",
+        "Multi-step AI workflows",
+        "AI fact-checking and safety",
+        "AI project review and pitching"
+      ],
+      "topicGroups": [
+        {
+          "label": "Understand",
+          "topics": [
+            "From chatbot to AI agent",
+            "Prompt writing"
+          ]
+        },
+        {
+          "label": "Build",
+          "topics": [
+            "AI agent design",
+            "Gemini Canvas",
+            "Multi-step AI workflows"
+          ]
+        },
+        {
+          "label": "Check",
+          "topics": [
+            "AI fact-checking and safety"
+          ]
+        },
+        {
+          "label": "Present",
+          "topics": [
+            "AI project review and pitching"
+          ]
+        }
+      ],
+      "journey": [
+        {
+          "label": "Audience",
+          "detail": "Form 1 to Form 4 students, each working on an individual project."
+        },
+        {
+          "label": "Concept",
+          "detail": "How an agent differs from a chatbot: a goal, a few steps, and a person checking the result."
+        },
+        {
+          "label": "Hands-on",
+          "detail": "Designing on an Agent Card, then building and chaining the steps in Gemini Canvas."
+        },
+        {
+          "label": "Application",
+          "detail": "Project clinics, a round of testing and improvement, and a 2-minute pitch for the final submission."
+        }
+      ],
+      "evidence": [
+        "ekelas-studio",
+        "ekelas-team"
+      ],
+      "featured": true,
+      "visibility": "public"
+    },
+    {
       "slug": "marii-dep-gemini-enterprise",
       "title": "Gemini Enterprise for Automotive",
       "mode": "structured-training",
@@ -10,6 +172,7 @@
         "Google Cloud",
         "Awantec"
       ],
+      "dateLabel": "",
       "dateStart": "2026-10-17",
       "dateEnd": "2026-10-18",
       "year": 2026,
@@ -94,6 +257,7 @@
       "role": "Internal Technical Trainer / Knowledge Sharing",
       "organization": "AEM Energy Solutions Sdn Bhd",
       "partners": [],
+      "dateLabel": "",
       "dateStart": null,
       "dateEnd": null,
       "year": null,
@@ -122,6 +286,7 @@
       "role": "Speaker / Technical Sharing",
       "organization": "Universiti Putra Malaysia",
       "partners": [],
+      "dateLabel": "",
       "dateStart": null,
       "dateEnd": null,
       "year": 2025,
@@ -150,6 +315,7 @@
         "Google Malaysia",
         "Awantec"
       ],
+      "dateLabel": "",
       "dateStart": "2026-08-05",
       "dateEnd": "2026-08-06",
       "year": 2026,
