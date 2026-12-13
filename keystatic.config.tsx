@@ -596,6 +596,7 @@ export default config({
             role: fields.text({ label: 'Role' }),
             organization: fields.text({ label: 'Organization' }),
             partners: textList('Partners', 'Partner'),
+            dateLabel: fields.text({ label: 'Date as text (optional; shown instead of the dates, which still set the order)' }),
             dateStart: fields.date({ label: 'Start date (leave empty if unknown)' }),
             dateEnd: fields.date({ label: 'End date' }),
             year: fields.integer({ label: 'Year (only when no exact date is known)' }),
