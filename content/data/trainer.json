@@ -74,7 +74,11 @@
           "detail": "An AI-assisted project and a final practical, with people reviewing every generated test."
         }
       ],
-      "evidence": [],
+      "evidence": [
+        "setel-group",
+        "setel-presenting",
+        "setel-labs"
+      ],
       "featured": true,
       "visibility": "public"
     },
@@ -151,7 +155,10 @@
           "detail": "Project clinics, a round of testing and improvement, and a 2-minute pitch for the final submission."
         }
       ],
-      "evidence": [],
+      "evidence": [
+        "ekelas-studio",
+        "ekelas-team"
+      ],
       "featured": true,
       "visibility": "public"
     },

@@ -38,6 +38,11 @@ function Facts({ e, wide }: { e: TrainerEngagement; wide?: boolean }) {
 
 // Captions for the photos an engagement lists as evidence (asset keys in assets.trainer).
 const photoCaption: Record<string, string> = {
+  'setel-group': 'The team',
+  'setel-presenting': 'In session',
+  'setel-labs': 'In the labs',
+  'ekelas-studio': 'Teaching online',
+  'ekelas-team': 'The team',
   'marii-dep-room': 'Day 1 · In session',
   'marii-dep-presenting': 'Where the session fits',
   'marii-dep-group-work': 'Day 2 · At the tables',
